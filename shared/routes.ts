@@ -28,6 +28,12 @@ export const errorSchemas = {
 // ============================================
 // API CONTRACT
 // ============================================
+// Helper for coercing string query params to booleans
+const booleanString = z.preprocess(
+  (val) => val === 'true' || val === true,
+  z.boolean()
+).optional();
+
 export const api = {
   venues: {
     list: {
@@ -37,7 +43,7 @@ export const api = {
         area: z.string().optional(),
         category: z.string().optional(),
         search: z.string().optional(),
-        hasVoucher: z.boolean().optional(),
+        hasVoucher: booleanString,
         priceLevel: z.coerce.number().optional(),
       }).optional(),
       responses: {
@@ -60,7 +66,7 @@ export const api = {
       input: z.object({
         area: z.string().optional(),
         date: z.string().optional(),
-        walkableFromMetro: z.boolean().optional(),
+        walkableFromMetro: booleanString,
       }).optional(),
       responses: {
         200: z.array(z.custom<typeof events.$inferSelect>()),

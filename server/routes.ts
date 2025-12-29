@@ -168,7 +168,7 @@ async function seedDatabase() {
 
   console.log('Seeding database...');
   
-  // Seed Venues
+  // Seed Venues - 25 venues across Doha
   const venuesData = [
     {
       name: "Sukar Pasha",
@@ -227,6 +227,239 @@ async function seedDatabase() {
       walkableFromMetro: false,
       images: ["https://images.unsplash.com/photo-1514362545857-3bc16549766b"],
       openingHours: "6pm - 1am"
+    },
+    {
+      name: "Ilios",
+      category: "Greek",
+      area: "The Pearl",
+      priceLevel: 2,
+      moodTags: ["Mediterranean", "Romantic"],
+      familyFriendly: true,
+      walkableFromMetro: false,
+      images: ["https://images.unsplash.com/photo-1544025162-d76694265947"],
+      openingHours: "12pm - 11pm",
+      vouchersEntertainer: true
+    },
+    {
+      name: "Spice Market",
+      category: "Asian Fusion",
+      area: "West Bay",
+      priceLevel: 3,
+      moodTags: ["Fancy", "Date Night"],
+      familyFriendly: false,
+      walkableFromMetro: true,
+      images: ["https://images.unsplash.com/photo-1555396273-367ea4eb4db5"],
+      openingHours: "6pm - 11pm",
+      vouchersMyBook: true
+    },
+    {
+      name: "Cut by Wolfgang Puck",
+      category: "Steakhouse",
+      area: "Msheireb",
+      priceLevel: 3,
+      moodTags: ["Fancy", "Business", "Special Occasion"],
+      familyFriendly: false,
+      walkableFromMetro: true,
+      images: ["https://images.unsplash.com/photo-1600891964092-4316c288032e"],
+      openingHours: "6pm - 12am"
+    },
+    {
+      name: "Al Manchab",
+      category: "Lebanese",
+      area: "Souq Waqif",
+      priceLevel: 2,
+      moodTags: ["Traditional", "Group"],
+      familyFriendly: true,
+      walkableFromMetro: true,
+      images: ["https://images.unsplash.com/photo-1529006557810-274b9b2fc783"],
+      openingHours: "12pm - 12am",
+      vouchersEntertainer: true
+    },
+    {
+      name: "Jiwan",
+      category: "Qatari",
+      area: "Museum of Islamic Art",
+      priceLevel: 3,
+      moodTags: ["Cultural", "Fine Dining", "View"],
+      familyFriendly: true,
+      walkableFromMetro: true,
+      images: ["https://images.unsplash.com/photo-1414235077428-338989a2e8c0"],
+      openingHours: "12pm - 10pm"
+    },
+    {
+      name: "La Mar",
+      category: "Peruvian",
+      area: "Lusail",
+      priceLevel: 3,
+      moodTags: ["Seafood", "Modern"],
+      familyFriendly: false,
+      walkableFromMetro: true,
+      images: ["https://images.unsplash.com/photo-1551218808-94e220e084d2"],
+      openingHours: "12pm - 11pm",
+      vouchersUrbanPoint: true
+    },
+    {
+      name: "Fire Lake Grill House",
+      category: "American",
+      area: "West Bay",
+      priceLevel: 2,
+      moodTags: ["Casual", "Group", "Sports"],
+      familyFriendly: true,
+      walkableFromMetro: true,
+      images: ["https://images.unsplash.com/photo-1558030006-450675393462"],
+      openingHours: "12pm - 12am",
+      vouchersEntertainer: true
+    },
+    {
+      name: "Izu",
+      category: "Mediterranean",
+      area: "The Pearl",
+      priceLevel: 2,
+      moodTags: ["Brunch", "Chill"],
+      familyFriendly: true,
+      walkableFromMetro: false,
+      images: ["https://images.unsplash.com/photo-1504674900247-0877df9cc836"],
+      openingHours: "8am - 11pm",
+      vouchersMyBook: true
+    },
+    {
+      name: "Morimoto",
+      category: "Japanese",
+      area: "West Bay",
+      priceLevel: 3,
+      moodTags: ["Fancy", "Sushi"],
+      familyFriendly: false,
+      walkableFromMetro: true,
+      images: ["https://images.unsplash.com/photo-1579027989536-b7b1f875659b"],
+      openingHours: "6pm - 11pm"
+    },
+    {
+      name: "Coya Doha",
+      category: "Latin American",
+      area: "Msheireb",
+      priceLevel: 3,
+      moodTags: ["Party", "Date Night", "Vibrant"],
+      familyFriendly: false,
+      walkableFromMetro: true,
+      images: ["https://images.unsplash.com/photo-1533777857889-4be7c70b33f7"],
+      openingHours: "7pm - 2am",
+      vouchersUrbanPoint: true
+    },
+    {
+      name: "The Butcher Shop",
+      category: "Steakhouse",
+      area: "Al Waab",
+      priceLevel: 2,
+      moodTags: ["Casual", "Meat Lovers"],
+      familyFriendly: true,
+      walkableFromMetro: false,
+      images: ["https://images.unsplash.com/photo-1558030006-450675393462"],
+      openingHours: "12pm - 11pm",
+      vouchersEntertainer: true
+    },
+    {
+      name: "Parisa Souq Waqif",
+      category: "Persian",
+      area: "Souq Waqif",
+      priceLevel: 2,
+      moodTags: ["Traditional", "Romantic", "Instagram"],
+      familyFriendly: true,
+      walkableFromMetro: true,
+      images: ["https://images.unsplash.com/photo-1576866209830-589e1bfbaa4d"],
+      openingHours: "12pm - 11pm",
+      vouchersMyBook: true
+    },
+    {
+      name: "Ryu",
+      category: "Japanese",
+      area: "Lusail",
+      priceLevel: 3,
+      moodTags: ["Omakase", "Fancy"],
+      familyFriendly: false,
+      walkableFromMetro: true,
+      images: ["https://images.unsplash.com/photo-1553621042-f6e147245754"],
+      openingHours: "6pm - 11pm"
+    },
+    {
+      name: "The Cheesecake Factory",
+      category: "American",
+      area: "The Pearl",
+      priceLevel: 2,
+      moodTags: ["Casual", "Family", "Desserts"],
+      familyFriendly: true,
+      walkableFromMetro: false,
+      images: ["https://images.unsplash.com/photo-1551024601-bec78aea704b"],
+      openingHours: "11am - 12am",
+      vouchersEntertainer: true
+    },
+    {
+      name: "Em Sherif",
+      category: "Lebanese",
+      area: "West Bay",
+      priceLevel: 3,
+      moodTags: ["Fancy", "Traditional"],
+      familyFriendly: true,
+      walkableFromMetro: true,
+      images: ["https://images.unsplash.com/photo-1544025162-d76694265947"],
+      openingHours: "12pm - 12am",
+      vouchersMyBook: true
+    },
+    {
+      name: "Sora by Endo",
+      category: "Japanese",
+      area: "Msheireb",
+      priceLevel: 3,
+      moodTags: ["Sushi", "Fine Dining"],
+      familyFriendly: false,
+      walkableFromMetro: true,
+      images: ["https://images.unsplash.com/photo-1579871494447-9811cf80d66c"],
+      openingHours: "6pm - 11pm"
+    },
+    {
+      name: "Toro Toro",
+      category: "Latin American",
+      area: "West Bay",
+      priceLevel: 3,
+      moodTags: ["Party", "Brunch"],
+      familyFriendly: false,
+      walkableFromMetro: true,
+      images: ["https://images.unsplash.com/photo-1504674900247-0877df9cc836"],
+      openingHours: "12pm - 3am",
+      vouchersUrbanPoint: true
+    },
+    {
+      name: "Nusret (Salt Bae)",
+      category: "Steakhouse",
+      area: "The Pearl",
+      priceLevel: 3,
+      moodTags: ["Fancy", "Instagram", "Special Occasion"],
+      familyFriendly: false,
+      walkableFromMetro: false,
+      images: ["https://images.unsplash.com/photo-1588168333986-5078d3ae3976"],
+      openingHours: "12pm - 1am"
+    },
+    {
+      name: "Sugar & Spice",
+      category: "Cafe",
+      area: "Aspire",
+      priceLevel: 1,
+      moodTags: ["Casual", "Breakfast"],
+      familyFriendly: true,
+      walkableFromMetro: false,
+      images: ["https://images.unsplash.com/photo-1495474472287-4d71bcdd2085"],
+      openingHours: "7am - 10pm",
+      vouchersEntertainer: true
+    },
+    {
+      name: "Karaki Lounge",
+      category: "Cafe",
+      area: "Msheireb",
+      priceLevel: 1,
+      moodTags: ["Chill", "Study", "Local"],
+      familyFriendly: true,
+      walkableFromMetro: true,
+      images: ["https://images.unsplash.com/photo-1509042239860-f550ce710b93"],
+      openingHours: "24 Hours"
     }
   ];
 
@@ -234,7 +467,7 @@ async function seedDatabase() {
     await storage.createVenue(v);
   }
 
-  // Seed Events
+  // Seed Events - 15 events
   const eventsData = [
     {
       title: "Qatar International Food Festival",
@@ -253,6 +486,123 @@ async function seedDatabase() {
       walkableFromMetro: true,
       priceRange: "Free",
       targetAudience: "Luxury"
+    },
+    {
+      title: "Katara European Jazz Festival",
+      type: "Concert",
+      dateTime: new Date("2025-01-25T19:00:00"),
+      area: "Katara",
+      walkableFromMetro: true,
+      priceRange: "QAR 150-350",
+      targetAudience: "Adults"
+    },
+    {
+      title: "QNL Book Fair",
+      type: "Exhibition",
+      dateTime: new Date("2025-03-01T10:00:00"),
+      area: "Education City",
+      walkableFromMetro: true,
+      priceRange: "Free",
+      targetAudience: "All Ages"
+    },
+    {
+      title: "Lusail Night Market",
+      type: "Market",
+      dateTime: new Date("2025-01-18T18:00:00"),
+      area: "Lusail",
+      walkableFromMetro: true,
+      priceRange: "Free Entry",
+      targetAudience: "Family"
+    },
+    {
+      title: "Doha Comedy Festival",
+      type: "Comedy",
+      dateTime: new Date("2025-02-10T20:00:00"),
+      area: "West Bay",
+      walkableFromMetro: true,
+      priceRange: "QAR 200-500",
+      targetAudience: "Adults"
+    },
+    {
+      title: "Art Night Qatar",
+      type: "Exhibition",
+      dateTime: new Date("2025-02-28T17:00:00"),
+      area: "Msheireb",
+      walkableFromMetro: true,
+      priceRange: "Free",
+      targetAudience: "Art Lovers"
+    },
+    {
+      title: "QF Family Weekend",
+      type: "Festival",
+      dateTime: new Date("2025-02-08T09:00:00"),
+      area: "Education City",
+      walkableFromMetro: true,
+      priceRange: "Free",
+      targetAudience: "Family"
+    },
+    {
+      title: "Souq Waqif Spring Festival",
+      type: "Festival",
+      dateTime: new Date("2025-03-15T16:00:00"),
+      area: "Souq Waqif",
+      walkableFromMetro: true,
+      priceRange: "Free",
+      targetAudience: "All Ages"
+    },
+    {
+      title: "The Pearl Yacht Show",
+      type: "Exhibition",
+      dateTime: new Date("2025-03-20T10:00:00"),
+      area: "The Pearl",
+      walkableFromMetro: false,
+      priceRange: "QAR 100",
+      targetAudience: "Luxury"
+    },
+    {
+      title: "Qatar Airways Grand Prix",
+      type: "Sports",
+      dateTime: new Date("2025-11-28T17:00:00"),
+      area: "Lusail Circuit",
+      walkableFromMetro: true,
+      priceRange: "QAR 500-2000",
+      targetAudience: "Sports Fans"
+    },
+    {
+      title: "MIA Park Movie Night",
+      type: "Cinema",
+      dateTime: new Date("2025-02-05T19:00:00"),
+      area: "Museum of Islamic Art",
+      walkableFromMetro: true,
+      priceRange: "Free",
+      targetAudience: "All Ages"
+    },
+    {
+      title: "Aspire Zone Fun Day",
+      type: "Sports",
+      dateTime: new Date("2025-01-31T08:00:00"),
+      area: "Aspire",
+      walkableFromMetro: false,
+      priceRange: "Free",
+      targetAudience: "Family"
+    },
+    {
+      title: "West Bay Gallery Opening",
+      type: "Exhibition",
+      dateTime: new Date("2025-02-14T18:00:00"),
+      area: "West Bay",
+      walkableFromMetro: true,
+      priceRange: "Free",
+      targetAudience: "Art Lovers"
+    },
+    {
+      title: "Qatar National Day Celebrations",
+      type: "Festival",
+      dateTime: new Date("2025-12-18T16:00:00"),
+      area: "Corniche",
+      walkableFromMetro: true,
+      priceRange: "Free",
+      targetAudience: "All Ages"
     }
   ];
 
@@ -260,5 +610,5 @@ async function seedDatabase() {
     await storage.createEvent(e);
   }
 
-  console.log('Seeding complete.');
+  console.log('Seeding complete with 25 venues and 15 events.');
 }
