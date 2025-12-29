@@ -1,0 +1,123 @@
+Build a NEW Next.js (TypeScript) web app called NAVI.
+
+This is NOT a REPL, NOT a Vite app, NOT an Express app.
+It must be a standard Next.js App Router project.
+
+PRODUCT:
+NAVI is a social decision engine for Doha.
+It helps users decide where to eat, what events to attend, and plan dates, family plans, or weekends.
+
+TECH REQUIREMENTS:
+- Next.js with App Router (/app)
+- TypeScript
+- Tailwind CSS for UI
+- Prisma + SQLite for MVP database
+- Mobile-first, Apple-like polished UX
+
+PAGES TO BUILD:
+1) Home (/)
+   - Large intent buttons:
+     Dinner
+     Events
+     Date
+     Family
+     Plan for me (AI)
+
+2) Restaurants (/restaurants)
+   - Instagram-style cards
+   - Filter chips: area, budget (1-3), vouchers, walkable from metro
+
+3) Events (/events)
+   - Cards with date filter
+   - Toggle: walkable from metro
+
+4) Planner (/planner)
+   - 4-step guided wizard:
+     who / mood / budget / area / vouchers yes-no
+   - Output: 3 suggested plans
+
+5) Chat (/chat)
+   - NAVI assistant (rule-based v1)
+   - Uses planner logic + database
+   - Returns max 4 suggestions
+   - Always ends with ONE CTA button
+
+6) Saved (/saved)
+   - Saved venues, events, plans
+
+7) Admin (/admin)
+   - Simple internal CRUD for venues, events, deals
+   - No auth for now (show warning banner)
+
+DATABASE MODELS (Prisma):
+User
+Venue
+Event
+Staycation
+Deal
+UserAction
+SavedItem
+
+Venue fields:
+id, name, category, area, priceLevel (1-3), moodTags (string[]),
+familyFriendly (boolean), walkableFromMetro (boolean),
+images (string[]), openingHours (string),
+sponsored (boolean),
+vouchersEntertainer (boolean),
+vouchersMyBook (boolean),
+vouchersUrbanPoint (boolean)
+
+Event fields:
+id, title, type, venueId (optional),
+dateTime, targetAudience, priceRange,
+area, walkableFromMetro
+
+Staycation fields:
+id, hotelName, area, priceRange,
+includes (string[]), commissionRate (number),
+availability (string)
+
+Deal fields:
+id, partner (ENTERTAINER | MYBOOK | URBANPOINT),
+venueId, validDays (string[]), conditions (string)
+
+UserAction fields:
+id, userId, actionType (VIEW | CLICK | BOOK | VOUCHER_CLICK | SAVE),
+entityType, entityId, createdAt
+
+SavedItem fields:
+id, userId, entityType, entityId, createdAt
+
+SEED DATA:
+- 25 venues across Doha (West Bay, Pearl, Lusail, Msheireb, Katara, Aspire, Al Waab, etc.)
+- 15 events (some walkable from metro)
+- 8 staycations
+- Deals linked to venues
+
+PLANNER LOGIC:
+Given inputs (who, mood, budget, area, vouchers),
+return top 3 plans.
+Each plan includes:
+- recommendation
+- one-line reason
+- voucher availability
+- mock travel time (area-based)
+
+CHAT BEHAVIOR:
+- Parse intents (dinner, date, family, weekend)
+- Call planner logic
+- Return 2–4 options max
+- End with ONE CTA: Book / Show nearby / Save / Build plan
+
+BOOKING (MVP):
+Booking just logs a UserAction and shows a success modal.
+
+DELIVERABLE:
+Create a fully runnable app on Replit.
+Include README with setup steps (prisma migrate, prisma seed, run dev).
+
+START BY:
+1) Setting up Tailwind
+2) Creating Prisma schema + migration
+3) Adding seed script
+4) Implementing core pages
